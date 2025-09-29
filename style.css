@@ -1,0 +1,38 @@
+.boxes1{
+      color: rgb(76, 70, 70);
+      background-color: rgb(70, 130, 70);
+      padding: 70px;
+        font-family: 'Roboto', sans-serif;
+      
+
+}
+.boxes2{
+     color: rgb(153, 146, 146);
+      background-color: rgba(26, 173, 114, 0.833);
+      padding: 70px;
+         font-family: 'Roboto', sans-serif;
+  
+     
+
+}
+.boxes3{
+     color: rgb(191, 182, 182);
+      background-color:rgb(194, 220, 230);
+      padding: 70px;
+        font-family: 'Roboto', sans-serif;
+      
+}
+.boxes4{
+     color: gainsboro;
+      background-color: whitesmoke;
+      padding: 70px;
+        font-family: 'Roboto', sans-serif;
+       
+}
+.main{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 180px;
+
+}
